@@ -78,9 +78,7 @@ public class Function
     /// <returns></returns>
     public async Task<GetItemResponse> FunctionHandler(string input, ILambdaContext context)
     {
-        var config = new DynamoDBContextConfig { Conversion = DynamoDBEntryConversion.V2 };
         var client = new AmazonDynamoDBClient();
-        var dbContext = new DynamoDBContext(new AmazonDynamoDBClient(), config);
 
         AWSConfigsDynamoDB.Context.TypeMappings[typeof(SnipData)] = new Amazon.Util.TypeMapping(typeof(SnipData), "SnipData");
         var request = new GetItemRequest

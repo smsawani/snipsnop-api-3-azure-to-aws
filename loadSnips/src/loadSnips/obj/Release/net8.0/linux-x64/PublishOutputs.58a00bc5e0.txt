@@ -1,0 +1,9 @@
+C:\Users\smsaw\source\repos\snipsnop-api-3-azure-to-aws\loadSnips\src\loadSnips\bin\Release\net8.0\publish\loadSnips.deps.json
+C:\Users\smsaw\source\repos\snipsnop-api-3-azure-to-aws\loadSnips\src\loadSnips\bin\Release\net8.0\publish\loadSnips.runtimeconfig.json
+C:\Users\smsaw\source\repos\snipsnop-api-3-azure-to-aws\loadSnips\src\loadSnips\bin\Release\net8.0\publish\loadSnips.pdb
+C:\Users\smsaw\source\repos\snipsnop-api-3-azure-to-aws\loadSnips\src\loadSnips\bin\Release\net8.0\publish\Amazon.Lambda.Core.dll
+C:\Users\smsaw\source\repos\snipsnop-api-3-azure-to-aws\loadSnips\src\loadSnips\bin\Release\net8.0\publish\Amazon.Lambda.Serialization.SystemTextJson.dll
+C:\Users\smsaw\source\repos\snipsnop-api-3-azure-to-aws\loadSnips\src\loadSnips\bin\Release\net8.0\publish\AWSSDK.Core.dll
+C:\Users\smsaw\source\repos\snipsnop-api-3-azure-to-aws\loadSnips\src\loadSnips\bin\Release\net8.0\publish\AWSSDK.DynamoDBv2.dll
+C:\Users\smsaw\source\repos\snipsnop-api-3-azure-to-aws\loadSnips\src\loadSnips\bin\Release\net8.0\publish\Newtonsoft.Json.dll
+C:\Users\smsaw\source\repos\snipsnop-api-3-azure-to-aws\loadSnips\src\loadSnips\bin\Release\net8.0\publish\loadSnips.dll

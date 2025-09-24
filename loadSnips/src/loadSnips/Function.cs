@@ -4,6 +4,7 @@ using Amazon.DynamoDBv2.DataModel;
 using Amazon.DynamoDBv2.Model;
 using Amazon.Lambda.Core;
 using Amazon.Lambda.Serialization.SystemTextJson;
+using Amazon.Runtime.EventStreams.Internal;
 using Newtonsoft.Json;
 using System.Net;
 using System.Threading.Tasks;
@@ -76,7 +77,7 @@ public class Function
     /// <param name="input">The event for the Lambda function handler to process.</param>
     /// <param name="context">The ILambdaContext that provides methods for logging and describing the Lambda environment.</param>
     /// <returns></returns>
-    public async Task<GetItemResponse> FunctionHandler(string input, ILambdaContext context)
+    public async Task<string> FunctionHandler(object input, ILambdaContext context)
     {
         var client = new AmazonDynamoDBClient();
 
@@ -88,9 +89,9 @@ public class Function
                 {{ "id", new AttributeValue {
                    S = "232423"
                   }},
-                { "userId", new AttributeValue {
-                   S = "smsawani@gmail.com"
-                  }}
+                //{ "userId", new AttributeValue {
+                //   S = "smsawani@gmail.com"
+                //  }}
             },
             ProjectionExpression = "id, userId, endTime",
             ConsistentRead = true
@@ -98,6 +99,12 @@ public class Function
 
         var response = await client.GetItemAsync(request);
 
-        return response;
+        string output = "";
+        foreach (var attribute in response.Item)
+        {
+            output += $"Key: {attribute.Key}, Value: {attribute.Value.S}\n";        
+        }
+
+        return output;
     }
 }
